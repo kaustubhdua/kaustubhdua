@@ -2,16 +2,16 @@
 
 Last reviewed: 30 December 2026
 
-This is the detailed companion to the six-project Setlist in the profile README. Projects are ordered for resume value and engineering diversity, not commit volume or technology count. Repository READMEs, release gates and commit history remain authoritative. For team projects, claim only work supported by your own commits/PRs.
+This is the detailed companion to the five-project Setlist in the profile README. Projects are ordered for resume value and engineering diversity, not commit volume or technology count. Repository READMEs, release gates and commit history remain authoritative. For team projects, claim only work supported by your own commits/PRs.
 
-## Six featured projects
+## Five featured projects
 
-### 1. JIIT Youth Club 128 — official campus platform
-**Story:** a real stakeholder-facing platform for the JIIT 128 campus ecosystem.
+### 1. GenomeGuard — cumulative disclosure control for genomic data
+**Story:** individually safe answers can combine to identify one person; this system remembers past answers and refuses the one that would.
 
-- **Engineering:** React 19, Vite, React Router, Supabase Cloud, PostgreSQL/RLS, Edge Functions, WebGL/OGL, GSAP/Motion, Sharp media derivatives, route-shell pre-rendering, PWA caching and accessibility.
-- **Evidence:** [repository](https://github.com/kaustubhdua/JYC-Website2) · [README](https://github.com/kaustubhdua/JYC-Website2/blob/main/README.md)
-- **Attribution/status:** official internal platform maintained by the authorized technical team; repository is closed to outside contributions. The README credits Aanya Goel and Kaustubh Dua. Attribute only personal modules and changes supported by your commit history. Do not claim sole authorship.
+- **Engineering:** Python/Starlette, a durable linear-measurement ledger assessed per organisation, relative-aware exposure estimates, attack simulator, expiring research permissions, PostgreSQL Row Level Security and a hash-chained audit log.
+- **Evidence:** [README](https://github.com/kaustubhdua/GenomeGuard/blob/main/README.md) · [design](https://github.com/kaustubhdua/GenomeGuard/blob/main/docs/cumulative-disclosure.md) · [evaluation](https://github.com/kaustubhdua/GenomeGuard/blob/main/docs/cumulative-eval.md) · [threat model](https://github.com/kaustubhdua/GenomeGuard/blob/main/docs/threat-model.md)
+- **Boundary:** research prototype. On 600 synthetic donors the ledger prevented every tested patient-differencing attack, while a 15-minute monitor prevented none once queries were 20 minutes apart. Attackers were scripted and benign traffic was assumed. Not for clinical use or real patient data.
 
 ### 2. RideForge — transactional bike-taxi booking and dispatch
 **Story:** multi-role backend whose booking and driver-offer state lives in database transactions.
@@ -41,17 +41,32 @@ This is the detailed companion to the six-project Setlist in the profile README.
 - **Evidence:** [repository](https://github.com/kaustubhdua/Saathi) · [evaluation](https://github.com/kaustubhdua/Saathi/blob/main/docs/EVALUATION.md) · [voice runtime](https://github.com/kaustubhdua/Saathi/blob/main/docs/VOICE_RUNTIME.md) · [open-source architecture](https://github.com/kaustubhdua/Saathi/blob/main/docs/OPEN_SOURCE_FIRST.md)
 - **Attribution/status:** multi-contributor MVP. Synthetic intent tests are not real-world speech accuracy; durable memory, provider-backed latency/accuracy and phone transport remain gates. Attribute your own work from commit history.
 
-### 6. JIIT Toppers — a student workspace with database-enforced privacy
+## More builds
+
+- **Smart Waste:** telemetry, prioritisation, capacity-aware routes and dispatch. Engineering prototype on synthetic data; no municipal pilot or measured savings. [Repository](https://github.com/kaustubhdua/smart_waste_project)
+- **PatchPilot:** explainable triage of pull-request diffs without running submitted code. Early MVP; precision and recall are not established. [Repository](https://github.com/kaustubhdua/PatchPilot)
+- **NIRDHOOM:** field-first crop-residue coordination. Multi-contributor prototype with seeded records, not field-pilot results. The source is private.
+- **Infracis:** sourced location research that shows its unknowns. MVP, not verified as production-ready; not a valuation or safety guarantee. [Repository](https://github.com/kaustubhdua/infracis)
+- **Akash Chalak:** air-quality and formaldehyde hotspot maps from station, fire and wind data. Prototype; values between stations are estimates. [Repository](https://github.com/kaustubhdua/Akash-Chalak)
+- **Adapt AI:** recommends a local AI model that fits the computer. Four-person team project; my main contribution is the experimental coding platform. [Repository](https://github.com/kaustubhdua/adapt-ai)
+
+## Founder work
+
+### JIIT Toppers — a student workspace with database-enforced privacy
 **Story:** one live place for classes, attendance, exams, notes and campus life, where the database itself refuses to show one student another's records.
 
 - **Engineering:** Next.js 16, React 19, TypeScript, Prisma/PostgreSQL with Row Level Security through a restricted role, Neon Auth, Zod, idempotent writes, browser add-on, Android app, optional on-device model, Playwright end-to-end tests.
 - **Evidence:** [repository](https://github.com/Jiit-toppers/web) · [security posture](https://github.com/Jiit-toppers/web/blob/main/docs/security-posture.md) · [per-student access](https://github.com/Jiit-toppers/web/blob/main/lib/db/as-student.ts) · [CI](https://github.com/Jiit-toppers/web/actions)
 - **Attribution/status:** project owner and lead developer; three other students contributed. Independent project, not an official JIIT service. No user numbers are published. The source is readable but proprietary.
 
+### AtithiWorks — technology for food businesses
+
+In development, with early prototypes on sample businesses and sample data. No clients are claimed, and the source is private.
+
 ## Display rules
 
-- Keep six featured cards and a concise stack summary; put deep implementation detail in this index and the repositories.
+- Keep five featured cards and a concise stack summary; put deep implementation detail in this index and the repositories.
 - Preserve monochrome art, responsive two-column layout and lazy-loaded below-the-fold assets.
 - Preserve team/fork attribution and prototype labels.
 - Never turn synthetic benchmarks, sample records, model outputs or CI checks into real-world impact claims.
-- Keep the project selection stable until another project has stronger implementation and verification evidence than one of the six featured builds.
+- Keep the project selection stable until another project has stronger implementation and verification evidence than one of the five featured builds.

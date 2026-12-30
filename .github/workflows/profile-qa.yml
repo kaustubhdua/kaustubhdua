@@ -26,7 +26,7 @@ jobs:
           checks = {
               "ECM identity": "electronics & computer engineering" in readme.lower(),
               "exact original banner URL": "d2ol7oe51mr4n9.cloudfront.net/user_3JuNbn6G1fWehaUubucloQMU8cb/e0930052-b661-4682-a281-67b390d8146e.png" in readme,
-              "featured projects": all(name in readme[readme.index("FEATURED BUILDS / SIX PROJECTS"):readme.index("UPSTREAM / OPEN-SOURCE CONTRIBUTIONS")] for name in ("JIIT YOUTH CLUB 128", "RIDEFORGE", "BHARATSIM", "SATARK SENTINEL", "SAATHI", "JIIT TOPPERS")),
+              "featured projects": all(name in readme[readme.index("FEATURED BUILDS / FIVE PROJECTS"):readme.index("<details>" + chr(10) + "<summary><strong>More builds")] for name in ("GENOMEGUARD", "RIDEFORGE", "BHARATSIM", "SATARK SENTINEL", "SAATHI")),
               "recruiter quick links": all(url in readme for url in ("https://github.com/kaustubhdua", "https://www.linkedin.com/in/kaustubh-dua-2b5a76416", "mailto:kaustubhdua1991@gmail.com")),
               "clear three-part engineering focus": all(label in readme for label in ("Full-stack builds", "Applied AI & data", "Reliability & open source")),
               "compact core stack": all(f"![{name}]" in readme for name in ("Python", "TypeScript", "React", "FastAPI", "PostgreSQL")),
@@ -42,8 +42,8 @@ jobs:
               "animated footer": "assets/profile-footer.svg" in readme,
               "animated guitar section": "assets/guitar-studio.svg" in readme,
               "animated studio loop section": "assets/studio-loop.svg?v=20261108-studio-loop" in readme,
-              "six individual featured project artworks": all(f"assets/projects/{name}.svg?v=20261108-project-art" in readme for name in ("jyc", "rideforge", "bharatsim", "satark", "saathi", "jiit-toppers")),
-              "featured projects accurately scoped": all(token in (readme + Path("docs/PROJECT_RESEARCH_INDEX.md").read_text(encoding="utf-8")) for token in ("technical team", "prototype", "portfolio MVP", "synthetic")),
+              "five individual featured project artworks": all(f"assets/projects/{name}.svg?v=20261108-project-art" in readme for name in ("genomeguard", "rideforge", "bharatsim", "satark", "saathi")),
+              "featured projects accurately scoped": all(token in (readme + Path("docs/PROJECT_RESEARCH_INDEX.md").read_text(encoding="utf-8")) for token in ("Four-person team", "prototype", "portfolio MVP", "synthetic")),
               "no stale repository references": not any(f"github.com/kaustubhdua/{name}" in readme for name in ("Foodie", "HEALCONNECT", "inkloom")),
               "theme-aware contribution history": all(f"assets/lifetime.{theme}.svg?v=20261108-self-hosted-history" in readme for theme in ("light", "dark")),
               "self-hosted overview stats": all(f"assets/overview.{theme}.svg?v=20261108-self-hosted-overview" in readme for theme in ("light", "dark")),
@@ -111,29 +111,31 @@ jobs:
           # Keep the curated repository links explicit and typo-resistant.
           expected_repositories = (
               "Smart_bike_taxi_platform", "Bharat-Sim", "Satark",
-              "JYC-Website2", "Saathi", "Portfolio-",
+              "GenomeGuard", "Saathi", "Portfolio-",
+              "smart_waste_project", "PatchPilot", "infracis", "Akash-Chalak", "adapt-ai",
           )
           for repository in expected_repositories:
               assert f"https://github.com/kaustubhdua/{repository}" in readme, f"Missing project link: {repository}"
           assert "https://github.com/Jiit-toppers/web" in readme, "Missing project link: Jiit-toppers/web"
-          assert "More builds" not in readme, "List only the six selected projects"
+          founder = readme[readme.index("FOUNDER & BUILDER"):readme.index("FEATURED BUILDS / FIVE PROJECTS")]
+          assert "JIIT TOPPERS" in founder and "ATITHIWORKS" in founder, "Founder work must stay separate from projects"
           # Signed-out visitors get a 404 on private repositories, so the profile must not link to them.
-          for repository in ("nihdhoom", "JYC-Website"):
+          for repository in ("nihdhoom", "JYC-Website", "atithiworks", "atithi-mithai", "atithi-pos", "atithi-dine"):
               assert not re.search(rf"github\.com/kaustubhdua/{re.escape(repository)}(?![\w-])", readme), f"Link to a private repository: {repository}"
 
           # Reject duplicate featured project cards and duplicate rows in the stack index.
-          featured_start = readme.index("FEATURED BUILDS / SIX PROJECTS")
-          featured_end = readme.index("UPSTREAM / OPEN-SOURCE CONTRIBUTIONS", featured_start)
+          featured_start = readme.index("FEATURED BUILDS / FIVE PROJECTS")
+          featured_end = readme.index("<details>" + chr(10) + "<summary><strong>More builds", featured_start)
           featured = readme[featured_start:featured_end]
-          for slug in ("jyc", "rideforge", "bharatsim", "satark", "saathi", "jiit-toppers"):
+          for slug in ("genomeguard", "rideforge", "bharatsim", "satark", "saathi"):
               assert featured.count(f"./assets/projects/{slug}.svg?") == 1, f"Expected one artwork card: {slug}"
-          assert all(name in featured for name in ("JIIT YOUTH CLUB 128", "RIDEFORGE", "BHARATSIM", "SATARK SENTINEL", "SAATHI", "JIIT TOPPERS")), "All six featured project names must be visible"
-          assert featured.count("./assets/projects/") == 6, "Featured gallery must contain exactly six project artworks"
-          gallery_start = readme.index("FEATURED BUILDS / SIX PROJECTS")
+          assert all(name in featured for name in ("GENOMEGUARD", "RIDEFORGE", "BHARATSIM", "SATARK SENTINEL", "SAATHI")), "All five featured project names must be visible"
+          assert featured.count("./assets/projects/") == 5, "Featured gallery must contain exactly five project artworks"
+          gallery_start = readme.index("FEATURED BUILDS / FIVE PROJECTS")
           gallery_table_start = readme.index("<table>", gallery_start)
           gallery_end = readme.index("</table>", gallery_table_start)
           gallery = readme[gallery_table_start:gallery_end]
-          assert gallery.count('<td width="50%" align="center" valign="top">') == 6 and gallery.count("<tr>") == 3, "Featured project artwork must use a readable two-column, three-row grid"
+          assert gallery.count('<td width="50%" align="center" valign="top">') == 4 and gallery.count('<td colspan="2" align="center" valign="top">') == 1 and gallery.count("<tr>") == 3, "Featured project artwork must use a readable two-column, three-row grid"
           # The profile is a concise project overview; deep technical detail belongs in the linked research index.
           assert "./docs/PROJECT_RESEARCH_INDEX.md" in readme, "Missing project research index"
           assert featured.count("FLOW /") == 0, "Do not repeat workflow summaries in the profile overview"
@@ -155,7 +157,7 @@ jobs:
                   assert "width:720px" in source, f"Reduced-motion title should remain fully visible: {path}"
               style = re.search(r"<style>(.*?)</style>", source, flags=re.S)
               assert style and style.group(1).count("{") == style.group(1).count("}"), f"Unbalanced heading CSS: {path}"
-          animated_assets = (Path("assets/profile-motion.svg"), Path("assets/profile-footer.svg"), Path("assets/system-map.svg"), Path("assets/guitar-studio.svg"), Path("assets/studio-status.svg"), Path("assets/signal-chain.svg"), Path("assets/vu-meter.svg"), Path("assets/fretboard-progress.svg"), Path("assets/studio-loop.svg"), Path("assets/cinematic-header.svg"), Path("assets/section-transition.svg"), Path("assets/live-stats-console.svg"), Path("assets/projects/jyc.svg"), Path("assets/projects/rideforge.svg"), Path("assets/projects/bharatsim.svg"), Path("assets/projects/satark.svg"), Path("assets/projects/saathi.svg"), Path("assets/projects/smart-waste.svg"), Path("assets/projects/jiit-toppers.svg"), Path("assets/headings/studio-notes.svg"))
+          animated_assets = (Path("assets/profile-motion.svg"), Path("assets/profile-footer.svg"), Path("assets/system-map.svg"), Path("assets/guitar-studio.svg"), Path("assets/studio-status.svg"), Path("assets/signal-chain.svg"), Path("assets/vu-meter.svg"), Path("assets/fretboard-progress.svg"), Path("assets/studio-loop.svg"), Path("assets/cinematic-header.svg"), Path("assets/section-transition.svg"), Path("assets/live-stats-console.svg"), Path("assets/projects/jyc.svg"), Path("assets/projects/genomeguard.svg"), Path("assets/projects/rideforge.svg"), Path("assets/projects/bharatsim.svg"), Path("assets/projects/satark.svg"), Path("assets/projects/saathi.svg"), Path("assets/projects/smart-waste.svg"), Path("assets/projects/jiit-toppers.svg"), Path("assets/headings/studio-notes.svg"))
           system_map = Path("assets/system-map.svg").read_text(encoding="utf-8")
           assert "<animate" not in system_map.lower(), "System map should use CSS motion so reduced-motion preferences can disable every moving element"
           assert "translateX(660px)" in system_map, "System map particle should traverse all three stages"

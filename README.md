@@ -38,13 +38,22 @@ I’m an **Electronics & Computer Engineering student at JIIT Noida**, building 
 
 <h2 id="setlist"><img src="./assets/headings/setlist.svg?v=20261009-text-reveal-v2" alt="Setlist" width="100%" loading="lazy"/></h2>
 
-<sub>FEATURED BUILDS / SIX PROJECTS, SIX DIFFERENT ENGINEERING PROBLEMS</sub>
+<sub>FOUNDER & BUILDER</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top"><strong>JIIT TOPPERS</strong><br/><sub>Founder and website builder · student developer organisation</sub><br/><sub>I lead its live website and Android app for JIIT students, with three student contributors. Independent; not an official JIIT service.</sub><br/><sub><a href="https://jiit-toppers.vercel.app">Live site</a> · <a href="https://github.com/Jiit-toppers">Organisation</a> · <a href="https://github.com/Jiit-toppers/web">Website source</a></sub></td>
+<td width="50%" valign="top"><strong>ATITHIWORKS</strong><br/><sub>Building now · technology for food businesses</sub><br/><sub>Websites and everyday tools for Indian restaurants and sweet shops. Early prototypes with sample businesses and sample data.</sub></td>
+</tr>
+</table>
+
+<sub>FEATURED BUILDS / FIVE PROJECTS, FIVE DIFFERENT ENGINEERING PROBLEMS</sub>
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/kaustubhdua/JYC-Website2"><img src="./assets/projects/jyc.svg?v=20261108-project-art" width="100%" alt="JIIT Youth Club official campus platform artwork" loading="lazy"/></a>
-<strong>JIIT YOUTH CLUB 128</strong><br/><sub>Official campus platform · technical team · co-created</sub><br/><sub>STACK / React 19 · JavaScript · Vite 8 · React Router · Supabase · WebGL/OGL · GSAP · Sharp · PWA</sub>
+<a href="https://github.com/kaustubhdua/GenomeGuard"><img src="./assets/projects/genomeguard.svg?v=20261108-project-art" width="100%" alt="GenomeGuard cumulative disclosure control artwork" loading="lazy"/></a>
+<strong>GENOMEGUARD</strong><br/><sub>Stops harmless-looking genomic queries combining to identify someone · research prototype, synthetic data</sub><br/><sub>STACK / Python · Starlette · PostgreSQL RLS · NumPy · cryptography · JavaScript · pytest · Playwright</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://github.com/kaustubhdua/Smart_bike_taxi_platform"><img src="./assets/projects/rideforge.svg?v=20261108-project-art" width="100%" alt="RideForge transactional dispatch and routing artwork" loading="lazy"/></a>
@@ -62,16 +71,41 @@ I’m an **Electronics & Computer Engineering student at JIIT Noida**, building 
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/kaustubhdua/Saathi"><img src="./assets/projects/saathi.svg?v=20261108-project-art" width="100%" alt="Saathi multilingual voice assistance artwork" loading="lazy"/></a>
+<td colspan="2" align="center" valign="top">
+<a href="https://github.com/kaustubhdua/Saathi"><img src="./assets/projects/saathi.svg?v=20261108-project-art" width="50%" alt="Saathi multilingual voice assistance artwork" loading="lazy"/></a><br/>
 <strong>SAATHI</strong><br/><sub>Local-first Hindi/Hinglish voice assistance · multi-contributor MVP</sub><br/><sub>STACK / Python · FastAPI · Next.js 16 · React 19 · Ollama · Vosk · Tesseract · eSpeak NG · WebSockets</sub>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/Jiit-toppers/web"><img src="./assets/projects/jiit-toppers.svg?v=20261108-project-art" width="100%" alt="JIIT Toppers student workspace artwork" loading="lazy"/></a>
-<strong>JIIT TOPPERS</strong><br/><sub>Student workspace, live on web and Android · project owner, student team</sub><br/><sub>STACK / Next.js 16 · React 19 · TypeScript · Prisma · PostgreSQL RLS · Neon Auth · WebLLM · Playwright</sub>
 </td>
 </tr>
 </table>
+
+<details>
+<summary><strong>More builds ↗</strong></summary>
+
+**Smart Waste** · [Source](https://github.com/kaustubhdua/smart_waste_project)  
+Waste-collection operations from sensor readings to approved jobs, capacity-aware routes and dispatch. Engineering prototype on synthetic data; no municipal pilot or measured saving is claimed.
+<sub>STACK / Python · FastAPI · PostgreSQL/PostGIS · SQLAlchemy · OR-Tools · OSRM · scikit-learn · Streamlit</sub>
+
+**PatchPilot** · [Source](https://github.com/kaustubhdua/PatchPilot)  
+Deterministic, explainable triage for untrusted pull-request diffs · early MVP. It never runs submitted code and is not a formal security audit; production precision/recall are not established.
+<sub>STACK / Python · FastAPI · Pydantic · Vanilla JavaScript · HTTPX · pytest · Ruff · Docker</sub>
+
+**NIRDHOOM** · Source private  
+Field-first crop-residue coordination across farmer requests, machine capacity, dispatch and traceable residue lots. Multi-contributor prototype; seeded and indicative records are not field-pilot outcomes.
+<sub>STACK / React 19 · TypeScript · Vite 8 · Supabase · PostgreSQL/PostGIS · Leaflet · Three.js · FastAPI · OR-Tools</sub>
+
+**Infracis** · [Source](https://github.com/kaustubhdua/infracis)  
+Location research for home buyers and renters that gives a source for each finding and shows what is still unknown. MVP; not a guarantee that a property or location is safe.
+<sub>STACK / Next.js 16 · React 19 · TypeScript · Tailwind 3 · Leaflet · Vitest · FastAPI/Redis backend prepared separately</sub>
+
+**Akash Chalak** · [Source](https://github.com/kaustubhdua/Akash-Chalak)  
+Air-quality and formaldehyde hotspot maps for India from station, fire and wind data. Prototype; values between stations are estimates, not regulatory measurements.
+<sub>STACK / Python · FastAPI · React/Leaflet · scikit-learn/DBSCAN · optional PostgreSQL</sub>
+
+**Adapt AI** · [Source](https://github.com/kaustubhdua/adapt-ai)  
+Recommends a local AI model that fits the computer, then runs it privately. Four-person team project; my main contribution is the experimental coding platform.
+<sub>STACK / Python · FastAPI · Ollama · Vanilla JS · Tailwind CDN · Chart.js · pytest</sub>
+
+</details>
 
 **UPSTREAM / OPEN-SOURCE CONTRIBUTIONS**
 
@@ -140,7 +174,7 @@ FastAPI · Starlette · Uvicorn · Pydantic · HTTPX · Supabase Auth · Supabas
 
 **Data & storage**
 
-PostgreSQL · Row Level Security · Prisma · SQLAlchemy · Psycopg 3 · Alembic · Nominatim · OSRM
+PostgreSQL · Row Level Security · Prisma · SQLAlchemy · Psycopg 3 · Alembic · SQLite · NumPy · Nominatim · OSRM
 
 **Device testing**
 
