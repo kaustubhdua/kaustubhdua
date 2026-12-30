@@ -47,7 +47,7 @@ I’m an **Electronics & Computer Engineering student at JIIT Noida**, building 
 </tr>
 </table>
 
-<sub>FEATURED BUILDS / FIVE PROJECTS, FIVE DIFFERENT ENGINEERING PROBLEMS</sub>
+<sub>FEATURED BUILDS / SIX PROJECTS, SIX DIFFERENT ENGINEERING PROBLEMS</sub>
 
 <table>
 <tr>
@@ -71,8 +71,12 @@ I’m an **Electronics & Computer Engineering student at JIIT Noida**, building 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="top">
-<a href="https://github.com/kaustubhdua/Saathi"><img src="./assets/projects/saathi.svg?v=20261108-project-art" width="50%" alt="Saathi multilingual voice assistance artwork" loading="lazy"/></a><br/>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/kaustubhdua/smart_waste_project"><img src="./assets/projects/smart-waste.svg?v=20261108-project-art" width="100%" alt="Smart Waste collection priority and routing artwork" loading="lazy"/></a>
+<strong>SMART WASTE</strong><br/><sub>Bin sensor data turned into capacity-aware collection routes · engineering prototype, synthetic data</sub><br/><sub>STACK / Python · FastAPI · PostgreSQL/PostGIS · SQLAlchemy · OR-Tools · OSRM · scikit-learn · Streamlit</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/kaustubhdua/Saathi"><img src="./assets/projects/saathi.svg?v=20261108-project-art" width="100%" alt="Saathi multilingual voice assistance artwork" loading="lazy"/></a>
 <strong>SAATHI</strong><br/><sub>Local-first Hindi/Hinglish voice assistance · multi-contributor MVP</sub><br/><sub>STACK / Python · FastAPI · Next.js 16 · React 19 · Ollama · Vosk · Tesseract · eSpeak NG · WebSockets</sub>
 </td>
 </tr>
@@ -80,10 +84,6 @@ I’m an **Electronics & Computer Engineering student at JIIT Noida**, building 
 
 <details>
 <summary><strong>More builds ↗</strong></summary>
-
-**Smart Waste** · [Source](https://github.com/kaustubhdua/smart_waste_project)  
-Waste-collection operations from sensor readings to approved jobs, capacity-aware routes and dispatch. Engineering prototype on synthetic data; no municipal pilot or measured saving is claimed.
-<sub>STACK / Python · FastAPI · PostgreSQL/PostGIS · SQLAlchemy · OR-Tools · OSRM · scikit-learn · Streamlit</sub>
 
 **PatchPilot** · [Source](https://github.com/kaustubhdua/PatchPilot)  
 Deterministic, explainable triage for untrusted pull-request diffs · early MVP. It never runs submitted code and is not a formal security audit; production precision/recall are not established.
