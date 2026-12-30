@@ -43,22 +43,22 @@ I’m an **Electronics & Computer Engineering student at JIIT Noida**, building 
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/kaustubhdua/JYC-Website"><img src="./assets/projects/jyc.svg?v=20261108-project-art" width="100%" alt="JIIT Youth Club official campus platform artwork" loading="lazy"/></a>
-<strong>JIIT YOUTH CLUB 128</strong><br/><sub>Official campus platform · technical team</sub><br/><sub>STACK / React 19 · TypeScript · Vite 8 · React Router · Supabase · WebGL/OGL · GSAP · Sharp · PWA</sub>
+<a href="https://github.com/kaustubhdua/JYC-Website2"><img src="./assets/projects/jyc.svg?v=20261108-project-art" width="100%" alt="JIIT Youth Club official campus platform artwork" loading="lazy"/></a>
+<strong>JIIT YOUTH CLUB 128</strong><br/><sub>Official campus platform · technical team · co-created</sub><br/><sub>STACK / React 19 · JavaScript · Vite 8 · React Router · Supabase · WebGL/OGL · GSAP · Sharp · PWA</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://github.com/kaustubhdua/Smart_bike_taxi_platform"><img src="./assets/projects/rideforge.svg?v=20261108-project-art" width="100%" alt="RideForge transactional dispatch and routing artwork" loading="lazy"/></a>
-<strong>RIDEFORGE</strong><br/><sub>Transactional bike-taxi booking and dispatch · portfolio MVP · strict short-lived auth</sub><br/><sub>STACK / C++17 · Boost.Beast · PostgreSQL · OpenSSL · React 19 · TypeScript · Vite 6 · Leaflet · Playwright</sub>
+<strong>RIDEFORGE</strong><br/><sub>Transactional bike-taxi booking and dispatch · portfolio MVP · expiring driver offers</sub><br/><sub>STACK / TypeScript · Supabase Edge Functions · PostgreSQL 17 · React 19 · Vite 6 · Leaflet · Playwright · C++17 baseline</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="https://github.com/kaustubhdua/Bharat-Sim"><img src="./assets/projects/bharatsim.svg?v=20261108-project-art" width="100%" alt="BharatSim Android resilience testing artwork" loading="lazy"/></a>
-<strong>BHARATSIM</strong><br/><sub>Android resilience testing · controlled-beta MVP · single-slot worker leases</sub><br/><sub>STACK / Python · FastAPI · React 19 · TypeScript · PostgreSQL · ADB · Android Emulator · Appium · Playwright</sub>
+<strong>BHARATSIM</strong><br/><sub>Android failure discovery and minimal reproductions · controlled-beta MVP</sub><br/><sub>STACK / Python · FastAPI · React 19 · TypeScript · PostgreSQL · ADB · Android Emulator · Appium · Playwright</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/kaustubhdua/Satark"><img src="./assets/projects/satark.svg?v=20261108-project-art" width="100%" alt="SATARK Sentinel incident investigation artwork" loading="lazy"/></a>
-<strong>SATARK SENTINEL</strong><br/><sub>Evidence-first incident investigation · DNS-pinned URL evidence</sub><br/><sub>STACK / Python · FastAPI · Next.js 15 · React 19 · Ollama · OpenCV · PDF.js · jsQR · Docker · CodeQL</sub>
+<a href="https://github.com/kaustubhdua/Satark"><img src="./assets/projects/satark.svg?v=20261108-project-art" width="100%" alt="SATARK Sentinel scam checking and incident investigation artwork" loading="lazy"/></a>
+<strong>SATARK SENTINEL</strong><br/><sub>In-browser scam and file checks, evidence-first cases · security prototype</sub><br/><sub>STACK / TypeScript · Next.js 15 · React 19 · Python · FastAPI · PDF.js · Kotlin · Jetpack Compose · CodeQL</sub>
 </td>
 </tr>
 <tr>
@@ -67,58 +67,15 @@ I’m an **Electronics & Computer Engineering student at JIIT Noida**, building 
 <strong>SAATHI</strong><br/><sub>Local-first Hindi/Hinglish voice assistance · multi-contributor MVP</sub><br/><sub>STACK / Python · FastAPI · Next.js 16 · React 19 · Ollama · Vosk · Tesseract · eSpeak NG · WebSockets</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/kaustubhdua/smart_waste_project"><img src="./assets/projects/smart-waste.svg?v=20261108-project-art" width="100%" alt="Smart Waste operations and fleet optimization artwork" loading="lazy"/></a>
-<strong>SMART WASTE</strong><br/><sub>Waste operations and fleet optimization · engineering prototype</sub><br/><sub>STACK / Python · FastAPI · PostgreSQL/PostGIS · SQLAlchemy · OR-Tools · OSRM · scikit-learn · Streamlit</sub>
+<a href="https://github.com/Jiit-toppers/web"><img src="./assets/projects/jiit-toppers.svg?v=20261108-project-art" width="100%" alt="JIIT Toppers student workspace artwork" loading="lazy"/></a>
+<strong>JIIT TOPPERS</strong><br/><sub>Student workspace, live on web and Android · project owner, student team</sub><br/><sub>STACK / Next.js 16 · React 19 · TypeScript · Prisma · PostgreSQL RLS · Neon Auth · WebLLM · Playwright</sub>
 </td>
 </tr>
 </table>
 
-<details>
-<summary><strong>More builds / experiments ↗</strong></summary>
+**UPSTREAM / OPEN-SOURCE CONTRIBUTIONS**
 
-**NIRDHOOM** · [Source](https://github.com/kaustubhdua/nihdhoom)  
-Field-first crop-residue coordination across farmer requests, machine capacity, dispatch and traceable residue lots. Multi-contributor prototype; seeded and indicative records are not field-pilot outcomes.
-<sub>STACK / React 19 · TypeScript · Vite 8 · Supabase · PostgreSQL/PostGIS · Leaflet · Three.js · FastAPI · OR-Tools</sub>
-
-**PatchPilot** · [Source](https://github.com/kaustubhdua/PatchPilot)  
-Deterministic, explainable triage for untrusted pull-request diffs · early MVP. It does not clone or execute submitted code and is not a formal security audit; production precision/recall are not established.
-<sub>STACK / Python · FastAPI · Pydantic · Vanilla JavaScript · HTTPX · pytest · Ruff · Docker</sub>
-
-**Adapt AI** · [Source](https://github.com/kaustubhdua/adapt-ai)  
-Team-built local-AI assistant exploring hardware-aware model selection and Ollama inference. The public repository is a fork-based contribution; individual scope should be attributed from its commit history.
-<sub>STACK / Python · FastAPI · Ollama · psutil · GPUtil · Vanilla JS · Tailwind CDN · Chart.js</sub>
-
-**Infracis** · [Source](https://github.com/kaustubhdua/infracis)  
-Evidence-first location due-diligence prototype combining geospatial context, provider-backed data and explainable risk signals. It is decision support, not a guarantee that a property or location is safe.
-<sub>STACK / Next.js 15 · React 18 · TypeScript · Tailwind 3 · Leaflet · Vitest · FastAPI/Redis backend prepared separately</sub>
-
-**AkashChalak** · [Source](https://github.com/kaustubhdua/Akash-Chalak)  
-Satellite-assisted air-quality and hotspot decision-support prototype using geospatial processing, clustering/interpolation and map-based exploration. Treat outputs as estimates with source and coverage limits, not regulatory measurements.
-<sub>STACK / Python · FastAPI · React/Leaflet · scikit-learn/DBSCAN · GeoPandas · Rasterio · xarray · NetCDF4 · Earth Engine</sub>
-
-**GenomeGuard** · [Source](https://github.com/kaustubhdua/GenomeGuard)  
-Genomic-data governance research prototype exploring consent, auditability, variant interpretation workflows and privacy-aware data boundaries. It is not a clinical diagnostic or production healthcare system.
-<sub>STACK / Python · Starlette · PostgreSQL · NumPy · cryptography · scikit-learn (optional) · FHIR R4</sub>
-
-**CrickVision** · [Source](https://github.com/kaustubhdua/CrickVision-)  
-Local-first cricket video computer-vision toolkit for generic person detection, shot-boundary heuristics and experimental tracking/calibration. It has no validated cricket-trained model or official-statistics accuracy claim.
-<sub>STACK / Python · PyTorch · Torchvision · OpenCV · NumPy · Pillow · Streamlit</sub>
-
-**JIIT Toppers** · [Source](https://github.com/kaustubhdua/Jiit-toppers-)  
-Student-focused academic platform with structured academic calculations, exam-calendar workflows, CSV handling and a PYQ study vault. The implementation audit and tests document the current feature boundaries.
-<sub>STACK / Next.js 16 · React 19 · TypeScript · Supabase SSR · Prisma · PostgreSQL · Zod</sub>
-
-**Weather Core Matrix** · [Source](https://github.com/kaustubhdua/weather-core-matrix)  
-Vanilla-JavaScript weather client demonstrating resilient asynchronous UI states, request timeouts, input encoding and explicit network/provider failures. It depends on the public wttr.in service.
-<sub>STACK / HTML · CSS · JavaScript · Fetch API · wttr.in</sub>
-
-**Nord Studio Task Manager** · [Source](https://github.com/kaustubhdua/nord-studio-task-manager)  
-Minimal browser task manager demonstrating accessible task creation, priority/filter state, localStorage persistence and explicit storage-error handling. Data remains local to the browser.
-<sub>STACK / HTML · CSS · JavaScript · localStorage</sub>
-
-[Browse all repositories →](https://github.com/kaustubhdua?tab=repositories)
-
-</details>
+<sub>Seven merged pull requests: six in [Lemma Platform](https://github.com/lemma-work/lemma-platform/pulls?q=is%3Apr+author%3Akaustubhdua+is%3Amerged), covering webhook identity, path containment and PostgreSQL 18 compatibility, and one in [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server/pull/15989), fixing guide links.</sub>
 
 <div align="center">
 
@@ -171,35 +128,29 @@ Minimal browser task manager demonstrating accessible task creation, priority/fi
 
 **Languages & application foundations**
 
-Python 3.10/3.11 · TypeScript · JavaScript · C++17 · SQL · HTML · CSS · Java 17
+Python · TypeScript · JavaScript · Kotlin · C++17 · SQL · HTML · CSS
 
 **Frontend & interaction**
 
-React 18/19 · Next.js 15/16 · Vite 6/8 · React Router 7 · Tailwind CSS 3/4 · Leaflet · Three.js · OGL/WebGL · GSAP · Motion · Streamlit · Folium · Streamlit-Folium · Chart.js · PDF.js · jsQR · react-markdown · remark-gfm · Geist · Tailwind PostCSS · lucide-react · React Icons · Hugeicons
+React 19 · Next.js 15/16 · Vite 6/8 · React Router · Tailwind CSS 4 · Jetpack Compose · Leaflet · Three.js · OGL/WebGL · GSAP · Motion · PDF.js · jsQR · Tesseract.js · lucide-react · Hugeicons
 
 **Backend & local intelligence**
 
-FastAPI · Starlette · Uvicorn · Boost.Beast · Supabase JS/SSR · Ollama · Vosk · WebSockets · Tesseract OCR · eSpeak NG · FFmpeg · Pydantic / Pydantic Settings · HTTPX · PyJWT · Redis · python-dotenv · python-multipart · psutil · GPUtil · nvidia-smi
+FastAPI · Starlette · Uvicorn · Pydantic · HTTPX · Supabase Auth · Supabase Edge Functions · Neon Auth · Zod · WebSockets · Ollama · WebLLM · Vosk · Tesseract OCR · eSpeak NG · FFmpeg
 
-**Data, geospatial & machine learning**
+**Data & storage**
 
-PostgreSQL · PostGIS · SQLAlchemy · Psycopg 3 · Alembic · Prisma · Zod · OR-Tools · OSRM · Nominatim · Overpass · pandas · NumPy · scikit-learn · PyTorch · Torchvision · OpenCV · Pillow · GeoPandas · Rasterio · xarray · NetCDF4 · Earth Engine API · CDS API · TensorFlow (declared integration dependency) · cryptography · msprime · openpyxl · joblib · jsonschema · Beacon v2-style API
+PostgreSQL · Row Level Security · Prisma · SQLAlchemy · Psycopg 3 · Alembic · Nominatim · OSRM
 
-**Interoperability & device testing**
+**Device testing**
 
-FHIR R4 · Beacon v2-style API · Android SDK platform-tools (ADB) · Android Emulator/AVD · Appium test fixtures · Gradle
+Android SDK platform-tools (ADB) · Android Emulator · Appium · Gradle
 
 **Build, delivery & verification**
 
-Node.js · Docker · Docker Compose · CMake · OpenSSL · libcurl · nlohmann/json · Sharp · Playwright / @playwright/test · axe-core · pytest · Ruff · Vitest · jsdom · ESLint · mypy · Oxlint · Hatchling · esbuild · @vitejs/plugin-react · wait-on · pypdf · ReportLab · GitHub Actions · CodeQL · npm audit
+Node.js · Docker · CMake · Sharp · Playwright · axe-core · pytest · Vitest · ESLint · GitHub Actions · CodeQL · npm audit
 
-**Provider integrations (project-specific / optional)**
-
-Open-Meteo · Overpass · NASA GIBS · wttr.in · CPCB · NASA FIRMS · Google Earth Engine · Copernicus CDS · Sarvam · Groq · Exotel · CARTO Voyager · Wazuh (optional telemetry adapter) · Microsoft Defender/Entra (prepared, not live-validated response adapters). `canvas-confetti` and `@hugeicons/*` are UI libraries; ADB/Android Emulator/Appium are isolated device-test tooling; `streamlit-folium` is the Streamlit map adapter. These are external services, optional adapters or data providers—not all installed runtime dependencies.
-
-![PyTorch](https://img.shields.io/badge/PyTorch-252525?style=flat-square&logo=pytorch&logoColor=F4EFE5)
-
-<a href="./docs/PROJECT_RESEARCH_INDEX.md">Project stories and implementation evidence ↗</a> · <a href="./docs/PROJECT_TECHNOLOGY_AUDIT.md">Read the full 16-project audit, implementation boundaries and source links ↗</a>
+<a href="./docs/PROJECT_RESEARCH_INDEX.md">Project stories and implementation evidence ↗</a> · <a href="./docs/PROJECT_TECHNOLOGY_AUDIT.md">Full stack audit and source links ↗</a>
 
 </details>
 

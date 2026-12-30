@@ -8,7 +8,7 @@ The profile README is a concise, evidence-backed index of work—not a substitut
 - Read its current default-branch README and inspect fork/ownership metadata.
 - Distinguish individual work, fork-based contributions, team projects, prototypes, demos and production deployments.
 - List only technologies evidenced in the repository's current code, manifests or documentation.
-- Keep the featured set to six projects; move secondary work to the expandable archive.
+- Keep the featured set to six projects; do not list secondary work on the profile.
 - Check the stack index for duplicate rows and remove links to deleted or inaccessible repositories.
 
 ## Visual and accessibility checks
