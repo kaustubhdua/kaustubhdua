@@ -22,14 +22,13 @@ The profile README is a concise, evidence-backed index of work—not a substitut
 ## Automated checks
 
 - `.github/workflows/profile-qa.yml` validates project references, local assets, in-page anchors, SVG structure/accessibility, animation fallbacks, duplicate featured entries and remote image availability.
-- `.github/workflows/profile-history.yml` runs daily and on manual dispatch. It generates self-hosted overview and lifetime contribution SVGs for light and dark themes, applies the neutral studio palette, validates the SVGs and commits only changed cards.
 - `.github/workflows/language-card.yml` refreshes the monochrome language card.
 - `.github/workflows/snake.yml` refreshes the contribution snake using the existing palettes.
 - The README's remaining streak card, badges and music links depend on their external providers. A passing profile QA run is a point-in-time smoke test, not a guarantee that third-party services will always render.
 
 ## Contribution data
 
-GitHub timestamps contribution activity in UTC. Public and private contribution visibility depends on the profile's privacy setting; private details remain anonymized. The generated overview/lifetime cards are sourced from GitHub's GraphQL contribution data. Never invent counts or replace a failed live data fetch with fabricated values.
+GitHub timestamps contribution activity in UTC. Public and private contribution visibility depends on the profile's privacy setting; private details remain anonymized. Never invent counts or replace a failed live data fetch with fabricated values.
 
 A README commit appears on the profile contribution graph only when GitHub's contribution requirements are met. Confirm the commit author email is linked to the account and allow time for the graph to refresh.
 

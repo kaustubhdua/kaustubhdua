@@ -2,8 +2,6 @@
 
 <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3JuNbn6G1fWehaUubucloQMU8cb/e0930052-b661-4682-a281-67b390d8146e.png" width="100%" alt="Kaustubh Dua — Electronics and Computer Engineering at JIIT Noida, building practical software"/>
 
-<img src="./assets/cinematic-header.svg?v=20261108-cinematic-header" width="100%" alt="Cinematic monochrome animated identity panel with kinetic typography, orbiting signal motif and waveform" loading="lazy"/>
-
 
 <p>
   <a href="#setlist"><img src="https://img.shields.io/badge/01-SETLIST-252525?style=flat-square&labelColor=111111&color=252525" alt="Setlist" loading="lazy"/></a>
@@ -242,20 +240,6 @@ Node.js · Docker · CMake · Sharp · Playwright · axe-core · pytest · Vites
 
 <div align="center">
 
-<img src="./assets/live-stats-console.svg?v=20261108-live-stats-console" width="100%" alt="Animated monochrome header for daily-refreshed GitHub statistics, language distribution and contribution streak cards" loading="lazy"/>
-
-<a href="https://github.com/kaustubhdua?tab=overview">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/lifetime.dark.svg?v=20261108-self-hosted-history"/>
-    <img src="./assets/lifetime.light.svg?v=20261108-self-hosted-history" width="88%" alt="Self-hosted monochrome lifetime GitHub contribution history card, refreshed by GitHub Actions" loading="lazy"/>
-  </picture>
-</a>
-<a href="https://github.com/kaustubhdua?tab=overview">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg?v=20261108-self-hosted-overview"/>
-    <img src="./assets/overview.light.svg?v=20261108-self-hosted-overview" height="170" alt="Self-hosted GitHub overview card with profile contribution and repository statistics, refreshed daily" loading="lazy"/>
-  </picture>
-</a>
 <a href="https://github.com/kaustubhdua?tab=repositories">
   <img src="./assets/most-used-languages.svg?v=20261009-live-card" height="170" alt="Automatically refreshed monochrome programming-language breakdown across owned non-fork, non-archived repositories" loading="lazy"/>
 </a>

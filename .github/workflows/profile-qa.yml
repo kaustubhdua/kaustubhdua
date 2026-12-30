@@ -35,7 +35,7 @@ jobs:
 
               "all six redesigned headings referenced": all(f"assets/headings/{name}.svg?v=20261009-text-reveal-v2" in readme for name in ("setlist", "rig-signal-chain", "on-the-turntable", "the-encore", "backstage-pass", "snake-contributions")),
               "no redundant audio ticker": "assets/profile-motion.svg" not in readme,
-              "cinematic monochrome header": "assets/cinematic-header.svg?v=20261108-cinematic-header" in readme,
+              "second identity banner stays removed": "assets/cinematic-header.svg" not in readme,
               "animated section transitions are restrained": readme.count("assets/section-transition.svg?v=20261108-signal-transition") == 1,
               "animated system map": "assets/system-map.svg" in readme,
               "system map cache version": "assets/system-map.svg?v=20261010-pipeline-beam-v2" in readme,
@@ -45,22 +45,17 @@ jobs:
               "six individual featured project artworks": all(f"assets/projects/{name}.svg?v=20261108-project-art" in readme for name in ("genomeguard", "rideforge", "bharatsim", "satark", "saathi", "smart-waste")),
               "featured projects accurately scoped": all(token in (readme + Path("docs/PROJECT_RESEARCH_INDEX.md").read_text(encoding="utf-8")) for token in ("Four-person team", "prototype", "portfolio MVP", "synthetic")),
               "no stale repository references": not any(f"github.com/kaustubhdua/{name}" in readme for name in ("Foodie", "HEALCONNECT", "inkloom")),
-              "theme-aware contribution history": all(f"assets/lifetime.{theme}.svg?v=20261108-self-hosted-history" in readme for theme in ("light", "dark")),
-              "self-hosted overview stats": all(f"assets/overview.{theme}.svg?v=20261108-self-hosted-overview" in readme for theme in ("light", "dark")),
-              "contribution refresh is automated": Path(".github/workflows/profile-history.yml").is_file(),
+              "contribution stats block stays removed": not any(name in readme for name in ("live-stats-console", "assets/lifetime.", "assets/overview.")),
               "language card uses Node 24-compatible checkout": "actions/checkout@v7" in Path(".github/workflows/language-card.yml").read_text(encoding="utf-8"),
               "language card refresh is concurrency-safe": all(token in Path(".github/workflows/language-card.yml").read_text(encoding="utf-8") for token in ("concurrency:", "git rebase " + chr(34) + "origin/$GITHUB_REF_NAME" + chr(34), "for attempt in 1 2 3")),
 
               "rendered browser QA workflow exists": Path(".github/workflows/profile-render-qa.yml").is_file(),
               "rendered browser QA covers desktop and mobile themes": all(token in Path(".github/workflows/profile-render-qa.yml").read_text(encoding="utf-8") for token in ("width: 1440", "width: 390", "colorScheme: test.theme", "prefersDark")),
               "rendered browser QA uses Node 24 actions": all(token in Path(".github/workflows/profile-render-qa.yml").read_text(encoding="utf-8") for token in ("actions/checkout@v7", "actions/setup-node@v7", "node-version: 24", "actions/upload-artifact@v6")),
-              "history refresh commit does not suppress QA": "[skip ci]" not in Path(".github/workflows/profile-history.yml").read_text(encoding="utf-8"),
               "snake push refresh is scoped to its own workflow": "paths:" in Path(".github/workflows/snake.yml").read_text(encoding="utf-8") and ".github/workflows/snake.yml" in Path(".github/workflows/snake.yml").read_text(encoding="utf-8"),
               
               "music section uses a restrained two-visual set": readme.count("assets/guitar-studio.svg") == 1 and readme.count("assets/studio-loop.svg?v=20261108-studio-loop") == 1 and "assets/fretboard-progress.svg" not in readme,
               "no redundant academic kicker": "assets/academic-kicker.svg" not in readme,
-              "profile statistics console": "assets/live-stats-console.svg?v=20261108-live-stats-console" in readme and "daily-refreshed GitHub statistics" in readme,
-              "statistics refresh cadence is described accurately": "SELF-HOSTED CARDS REFRESH DAILY OR WEEKLY" in Path("assets/live-stats-console.svg").read_text(encoding="utf-8") and "LIVE GITHUB CONSOLE" not in Path("assets/live-stats-console.svg").read_text(encoding="utf-8"),
               "electric guitar detail": all(token in Path("assets/guitar-studio.svg").read_text(encoding="utf-8") for token in ("six strings", "double-cutaway", "pickup", "tuning")),
               "lazy-loaded below-the-fold images": all((("d2ol7oe51mr4n9.cloudfront.net" in tag) or ('loading="lazy"' in tag.lower())) for tag in re.findall(r"<img[^>]*>", readme, flags=re.I)),
               "removed engineering approach": "## Engineering approach" not in readme,
@@ -157,7 +152,7 @@ jobs:
                   assert "width:720px" in source, f"Reduced-motion title should remain fully visible: {path}"
               style = re.search(r"<style>(.*?)</style>", source, flags=re.S)
               assert style and style.group(1).count("{") == style.group(1).count("}"), f"Unbalanced heading CSS: {path}"
-          animated_assets = (Path("assets/profile-motion.svg"), Path("assets/profile-footer.svg"), Path("assets/system-map.svg"), Path("assets/guitar-studio.svg"), Path("assets/studio-status.svg"), Path("assets/signal-chain.svg"), Path("assets/vu-meter.svg"), Path("assets/fretboard-progress.svg"), Path("assets/studio-loop.svg"), Path("assets/cinematic-header.svg"), Path("assets/section-transition.svg"), Path("assets/live-stats-console.svg"), Path("assets/projects/jyc.svg"), Path("assets/projects/genomeguard.svg"), Path("assets/projects/rideforge.svg"), Path("assets/projects/bharatsim.svg"), Path("assets/projects/satark.svg"), Path("assets/projects/saathi.svg"), Path("assets/projects/smart-waste.svg"), Path("assets/projects/jiit-toppers.svg"), Path("assets/headings/studio-notes.svg"))
+          animated_assets = (Path("assets/profile-motion.svg"), Path("assets/profile-footer.svg"), Path("assets/system-map.svg"), Path("assets/guitar-studio.svg"), Path("assets/studio-status.svg"), Path("assets/signal-chain.svg"), Path("assets/vu-meter.svg"), Path("assets/fretboard-progress.svg"), Path("assets/studio-loop.svg"), Path("assets/section-transition.svg"), Path("assets/projects/jyc.svg"), Path("assets/projects/genomeguard.svg"), Path("assets/projects/rideforge.svg"), Path("assets/projects/bharatsim.svg"), Path("assets/projects/satark.svg"), Path("assets/projects/saathi.svg"), Path("assets/projects/smart-waste.svg"), Path("assets/projects/jiit-toppers.svg"), Path("assets/headings/studio-notes.svg"))
           system_map = Path("assets/system-map.svg").read_text(encoding="utf-8")
           assert "<animate" not in system_map.lower(), "System map should use CSS motion so reduced-motion preferences can disable every moving element"
           assert "translateX(660px)" in system_map, "System map particle should traverse all three stages"
@@ -174,19 +169,6 @@ jobs:
                   assert css.count("{") == css.count("}"), f"Unbalanced CSS: {path}"
                   durations = [float(value) for value in re.findall(r"animation:[^;}]*?(\d+(?:\.\d+)?)s", css) if "infinite" in css]
                   assert all(duration >= 1 for duration in durations), f"Unexpectedly rapid animation: {path}"
-
-          # Generated contribution cards must stay monochrome, self-contained and theme-aware.
-          for card in ("overview", "lifetime"):
-              for theme in ("light", "dark"):
-                  path = Path(f"assets/{card}.{theme}.svg")
-                  source = path.read_text(encoding="utf-8")
-                  ET.parse(path)
-                  assert 'role="img"' in source and "aria-label=" in source, f"Missing accessible image semantics: {path}"
-                  assert "<title>" in source and "<desc>" in source, f"Missing SVG title/description: {path}"
-                  assert "prefers-reduced-motion" in source, f"Missing reduced-motion support: {path}"
-                  assert not re.search(r"<script\b|<foreignObject\b", source, re.I), f"Unexpected executable content: {path}"
-                  assert not any(token in source.lower() for token in ('href="http://', 'href="https://', 'src="http://', 'src="https://', 'url(http://', 'url(https://', '@import')), f"External SVG resource: {path}"
-                  assert not any(color in source.lower() for color in ("#3fb950", "#0e4429", "#025325", "#006d32", "#068c2e", "#26a641", "#0db83a", "#39d353", "#1a7f37", "#30a14e", "#9be9a8", "#5bdb79", "#40c463", "#4ab763", "#38834d", "#216e39")), f"Non-monochrome palette remains in {path}"
 
           # Validate every local SVG, unique IDs, and internal fragment references.
           svg_files = sorted(Path("assets").rglob("*.svg"))
