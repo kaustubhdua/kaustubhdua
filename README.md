@@ -2,8 +2,6 @@
 
 <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3JuNbn6G1fWehaUubucloQMU8cb/e0930052-b661-4682-a281-67b390d8146e.png" width="100%" alt="Kaustubh Dua — Electronics and Computer Engineering at JIIT Noida, building practical software"/>
 
-<img src="./assets/cinematic-header.svg?v=20261108-cinematic-header" width="100%" alt="Cinematic monochrome animated identity panel with kinetic typography, orbiting signal motif and waveform" loading="lazy"/>
-
 
 <p>
   <a href="#setlist"><img src="https://img.shields.io/badge/01-SETLIST-252525?style=flat-square&labelColor=111111&color=252525" alt="Setlist" loading="lazy"/></a>
