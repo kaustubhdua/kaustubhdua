@@ -2,16 +2,15 @@
 
 <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3JuNbn6G1fWehaUubucloQMU8cb/e0930052-b661-4682-a281-67b390d8146e.png" width="100%" alt="Kaustubh Dua — Electronics and Computer Engineering at JIIT Noida, building practical software"/>
 
-
 <p>
   <a href="#setlist"><img src="https://img.shields.io/badge/01-SETLIST-252525?style=flat-square&labelColor=111111&color=252525" alt="Setlist" loading="lazy"/></a>
   <a href="#rig-signal-chain"><img src="https://img.shields.io/badge/02-RIG_%26_SIGNAL_CHAIN-252525?style=flat-square&labelColor=111111&color=252525" alt="Rig and signal chain" loading="lazy"/></a>
   <a href="#on-the-turntable"><img src="https://img.shields.io/badge/03-ON_THE_TURNTABLE-252525?style=flat-square&labelColor=111111&color=252525" alt="On the turntable" loading="lazy"/></a>
-  <a href="#studio-loop"><img src="https://img.shields.io/badge/04-STUDIO_LOOP-252525?style=flat-square&labelColor=111111&color=252525" alt="Studio loop" loading="lazy"/></a>
+  <a href="#the-encore"><img src="https://img.shields.io/badge/04-THE_ENCORE-252525?style=flat-square&labelColor=111111&color=252525" alt="The encore" loading="lazy"/></a>
+  <a href="#backstage-pass"><img src="https://img.shields.io/badge/05-BACKSTAGE_PASS-252525?style=flat-square&labelColor=111111&color=252525" alt="Backstage pass" loading="lazy"/></a>
   <a href="https://github.com/kaustubhdua?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOSITORIES-252525?style=flat-square&labelColor=111111&color=252525" alt="All repositories" loading="lazy"/></a>
   <a href="https://github.com/kaustubhdua/kaustubhdua/actions/workflows/profile-qa.yml"><img src="https://img.shields.io/github/actions/workflow/status/kaustubhdua/kaustubhdua/profile-qa.yml?branch=main&label=PROFILE%20QA&style=flat-square&labelColor=111111&color=252525" alt="Profile README quality checks" loading="lazy"/></a>
 </p>
-
 
 I’m an **Electronics & Computer Engineering student at JIIT Noida**, building full-stack software and applied-AI systems. I care about dependable backends, useful data workflows and interfaces that make complex work easier to use.
 
@@ -83,29 +82,29 @@ I’m an **Electronics & Computer Engineering student at JIIT Noida**, building 
 <details>
 <summary><strong>More builds ↗</strong></summary>
 
-**PatchPilot** · [Source](https://github.com/kaustubhdua/PatchPilot)  
+**PatchPilot** · [Source](https://github.com/kaustubhdua/PatchPilot)
 Deterministic, explainable triage for untrusted pull-request diffs · early MVP. It never runs submitted code and is not a formal security audit; production precision/recall are not established.
 <sub>STACK / Python · FastAPI · Pydantic · Vanilla JavaScript · HTTPX · pytest · Ruff · Docker</sub>
 
-**NIRDHOOM** · Source private  
+**NIRDHOOM** · Source private
 Field-first crop-residue coordination across farmer requests, machine capacity, dispatch and traceable residue lots. Multi-contributor prototype; seeded and indicative records are not field-pilot outcomes.
 <sub>STACK / React 19 · TypeScript · Vite 8 · Supabase · PostgreSQL/PostGIS · Leaflet · Three.js · FastAPI · OR-Tools</sub>
 
-**Infracis** · [Source](https://github.com/kaustubhdua/infracis)  
+**Infracis** · [Source](https://github.com/kaustubhdua/infracis)
 Location research for home buyers and renters that gives a source for each finding and shows what is still unknown. MVP; not a guarantee that a property or location is safe.
 <sub>STACK / Next.js 16 · React 19 · TypeScript · Tailwind 3 · Leaflet · Vitest · FastAPI/Redis backend prepared separately</sub>
 
-**Akash Chalak** · [Source](https://github.com/kaustubhdua/Akash-Chalak)  
+**Akash Chalak** · [Source](https://github.com/kaustubhdua/Akash-Chalak)
 Air-quality and formaldehyde hotspot maps for India from station, fire and wind data. Prototype; values between stations are estimates, not regulatory measurements.
 <sub>STACK / Python · FastAPI · React/Leaflet · scikit-learn/DBSCAN · optional PostgreSQL</sub>
 
-**Adapt AI** · [Source](https://github.com/kaustubhdua/adapt-ai)  
+**Adapt AI** · [Source](https://github.com/kaustubhdua/adapt-ai)
 Recommends a local AI model that fits the computer, then runs it privately. Four-person team project; my main contribution is the experimental coding platform.
 <sub>STACK / Python · FastAPI · Ollama · Vanilla JS · Tailwind CDN · Chart.js · pytest</sub>
 
 </details>
 
-**UPSTREAM / OPEN-SOURCE CONTRIBUTIONS**
+<sub>UPSTREAM / OPEN-SOURCE CONTRIBUTIONS</sub>
 
 <sub>Seven merged pull requests: six in [Lemma Platform](https://github.com/lemma-work/lemma-platform/pulls?q=is%3Apr+author%3Akaustubhdua+is%3Amerged), covering webhook identity, path containment and PostgreSQL 18 compatibility, and one in [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server/pull/15989), fixing guide links.</sub>
 
@@ -113,13 +112,9 @@ Recommends a local AI model that fits the computer, then runs it privately. Four
 
 <img src="./assets/system-map.svg?v=20261010-pipeline-beam-v2" width="100%" alt="Animated map connecting product design, intelligence and reliability" loading="lazy"/>
 
-<img src="./assets/signal-chain.svg?v=20261010-signal-chain-v1" width="100%" alt="Animated monochrome guitar signal chain connecting idea, prototype, test and ship" loading="lazy"/>
-
 </div>
 
 ---
-
-
 
 <h2 id="rig-signal-chain"><img src="./assets/headings/rig-signal-chain.svg?v=20261009-text-reveal-v2" alt="Rig & Signal Chain" width="100%" loading="lazy"/></h2>
 
@@ -130,8 +125,6 @@ Recommends a local AI model that fits the computer, then runs it privately. Four
 **ENGINEERING TOOLKIT / VERIFIED ACROSS PROJECTS**
 
 <sub>Core technologies recurring across the codebase. Specialist libraries and infrastructure are documented with the projects that use them.</sub>
-
-<div align="center">
 
 **LANGUAGES & APPLICATIONS**
 
@@ -200,12 +193,10 @@ Node.js · Docker · CMake · Sharp · Playwright · axe-core · pytest · Vites
 
 <img src="./assets/studio-loop.svg?v=20261108-studio-loop" width="100%" alt="Animated monochrome vinyl record, flowing waveform and equalizer bars; decorative studio motion, not live audio telemetry" loading="lazy"/>
 
-
 **ON REPEAT / IRIS — GOO GOO DOLLS**
 
 <a href="https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs"><img src="https://img.shields.io/badge/SPOTIFY-LISTEN-252525?style=for-the-badge&logo=spotify&logoColor=white" alt="Listen to Iris by Goo Goo Dolls on Spotify" loading="lazy"/></a>
 <a href="https://www.youtube.com/results?search_query=Goo+Goo+Dolls+Iris+official"><img src="https://img.shields.io/badge/YOUTUBE-PLAY-252525?style=for-the-badge&logo=youtube&logoColor=white" alt="Find the official Iris music video on YouTube" loading="lazy"/></a>
-
 
 </div>
 
@@ -225,18 +216,11 @@ Node.js · Docker · CMake · Sharp · Playwright · axe-core · pytest · Vites
   </picture>
 </p>
 
-
 </div>
 
 ---
- 
-
 
 <h2 id="backstage-pass"><img src="./assets/headings/backstage-pass.svg?v=20261009-text-reveal-v2" alt="Backstage Pass" width="100%" loading="lazy"/></h2>
-
-</div>
-
-
 
 <div align="center">
 
@@ -248,11 +232,6 @@ Node.js · Docker · CMake · Sharp · Playwright · axe-core · pytest · Vites
 </a>
 
 </div>
-
-
-
-</div>
-
 
 ---
 
