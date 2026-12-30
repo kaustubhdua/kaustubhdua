@@ -2,7 +2,7 @@
 <title id="title">THE CONTRIBUTION SNAKE</title>
 <desc id="desc">Editorial heading with a left-to-right animated text highlight, a fine monochrome divider and a section-specific music-inspired accent.</desc>
 <defs><clipPath id="heading-reveal"><rect x="0" y="0" width="0" height="82" class="reveal-window"/></clipPath></defs>
-<text class="eyebrow" x="360" y="16" text-anchor="middle">06 / CONSISTENCY OVER TIME</text>
+<text class="eyebrow" x="360" y="16" text-anchor="middle">CONSISTENCY OVER TIME</text>
 <text class="heading-base" x="360" y="49" text-anchor="middle">THE CONTRIBUTION SNAKE</text>
 <text class="heading-highlight" x="360" y="49" text-anchor="middle" clip-path="url(#heading-reveal)">THE CONTRIBUTION SNAKE</text>
 <path class="rule" d="M0 66 H720"/>
